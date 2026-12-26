@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "user_handle": "Alex",
+  "session_id": "sess_20261226_060247",
+  "created_at": "2026-12-26T06:02:47",
+  "updated_at": "2026-12-26T06:03:39",
+  "demographics": {
+    "enabled": true,
+    "gender": "M",
+    "age": 25,
+    "occupation": 14
+  },
+  "selected_genres": [
+    "Action",
+    "Adventure",
+    "Horror",
+    "Sci-Fi",
+    "War"
+  ],
+  "seed_movie_ids": [
+    2571,
+    608,
+    924
+  ],
+  "liked_movie_ids": [
+    2571,
+    608,
+    924,
+    1214,
+    1215,
+    3576,
+    1261,
+    1278,
+    1258,
+    1394,
+    1201,
+    2804,
+    2791,
+    2288,
+    3777,
+    1242,
+    1222
+  ],
+  "liked_movie_titles": [
+    "Matrix, The (1999)",
+    "Fargo (1996)",
+    "2001: A Space Odyssey (1968)",
+    "Alien (1979)",
+    "Army of Darkness (1993)",
+    "Hidden, The (1987)",
+    "Evil Dead II (Dead By Dawn) (1987)",
+    "Young Frankenstein (1974)",
+    "Shining, The (1980)",
+    "Raising Arizona (1987)",
+    "Good, The Bad and The Ugly, The (1966)",
+    "Christmas Story, A (1983)",
+    "Airplane! (1980)",
+    "Thing, The (1982)",
+    "Nekromantik (1987)",
+    "Glory (1989)",
+    "Full Metal Jacket (1987)"
+  ],
+  "disliked_movie_ids": [],
+  "genre_weights": {
+    "Horror": 1.8185,
+    "Action": 1.6123,
+    "Comedy": 1.2373,
+    "Sci-Fi": 1.0196,
+    "War": 0.9272,
+    "Adventure": 0.8085,
+    "Drama": 0.3931,
+    "Western": 0.1458,
+    "Thriller": 0.1406
+  },
+  "diversity_config": {
+    "max_top_genre_share": 0.55,
+    "max_overlap": 1
+  }
+}

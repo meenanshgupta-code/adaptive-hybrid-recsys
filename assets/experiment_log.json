@@ -1,0 +1,886 @@
+{
+  "schema_version": "1.0",
+  "session_id": "sess_20261226_060247",
+  "user_handle": "Alex",
+  "updated_at": "2026-12-26T06:03:39",
+  "demographics": {
+    "enabled": true,
+    "gender": "M",
+    "age": 25,
+    "occupation": 14
+  },
+  "offline_benchmark": {
+    "model_1_svd": {
+      "name": "Model 1: Collaborative SVD",
+      "precision_at_5": 0.26933333333333337,
+      "ndcg_at_5": 0.29033909284865483,
+      "ild_at_5": 0.7083232679963112,
+      "catalog_coverage_pct": 5.356682977079577
+    },
+    "model_2_content": {
+      "name": "Model 2: Content-Era Hybrid",
+      "precision_at_5": 0.11266666666666665,
+      "ndcg_at_5": 0.13083111302672054,
+      "ild_at_5": 0.155697472418348,
+      "catalog_coverage_pct": 8.704609837754314
+    },
+    "eval_users": 300,
+    "k": 5
+  },
+  "summary": {
+    "rounds_completed": 14,
+    "model_1_svd_wins": 6,
+    "model_2_content_wins": 8,
+    "overlap_ties": 0,
+    "skips": 0,
+    "left_clicks_A": 10,
+    "right_clicks_B": 4,
+    "dominant_genre": "Horror"
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "timestamp": "2026-12-26T06:02:52",
+      "outcome": "pick",
+      "clicked_side": "A",
+      "winning_model": "model_2_content",
+      "left_model_id": "model_2_content",
+      "right_model_id": "model_1_svd",
+      "first_mover": "model_2_content",
+      "overlap_count": 0,
+      "overlap_movie_ids": [],
+      "picked_movie": {
+        "movie_idx": 1196,
+        "movie_id": 1214,
+        "title": "Alien (1979)",
+        "genres": "Action|Horror|Sci-Fi|Thriller",
+        "year": 1979,
+        "rank_in_slate": 1,
+        "tag": "[Core Match]"
+      },
+      "list_a_stats": {
+        "top_genre": "Action",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.4436
+      },
+      "list_b_stats": {
+        "top_genre": "Action",
+        "core_cap": 3,
+        "core_count": 2,
+        "diversity_count": 3,
+        "top_genre_share": 0.4,
+        "ild": 0.8497
+      },
+      "list_a_movie_ids": [
+        1214,
+        1196,
+        1200,
+        3770,
+        1653
+      ],
+      "list_b_movie_ids": [
+        750,
+        296,
+        2657,
+        648,
+        2028
+      ],
+      "top_genre_after_round": "Action",
+      "genre_weights_snapshot": {
+        "Action": 1.0875,
+        "Horror": 1.0875,
+        "Sci-Fi": 1.0875,
+        "Adventure": 0.97,
+        "War": 0.97,
+        "Thriller": 0.0875
+      }
+    },
+    {
+      "round": 2,
+      "timestamp": "2026-12-26T06:02:56",
+      "outcome": "pick",
+      "clicked_side": "A",
+      "winning_model": "model_2_content",
+      "left_model_id": "model_2_content",
+      "right_model_id": "model_1_svd",
+      "first_mover": "model_1_svd",
+      "overlap_count": 0,
+      "overlap_movie_ids": [],
+      "picked_movie": {
+        "movie_idx": 1197,
+        "movie_id": 1215,
+        "title": "Army of Darkness (1993)",
+        "genres": "Action|Adventure|Comedy|Horror|Sci-Fi",
+        "year": 1993,
+        "rank_in_slate": 3,
+        "tag": "[Core Match]"
+      },
+      "list_a_stats": {
+        "top_genre": "Action",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.4974
+      },
+      "list_b_stats": {
+        "top_genre": "Action",
+        "core_cap": 3,
+        "core_count": 2,
+        "diversity_count": 3,
+        "top_genre_share": 0.4,
+        "ild": 0.8275
+      },
+      "list_a_movie_ids": [
+        2288,
+        589,
+        1215,
+        32,
+        29
+      ],
+      "list_b_movie_ids": [
+        541,
+        1387,
+        1240,
+        3471,
+        1204
+      ],
+      "top_genre_after_round": "Action",
+      "genre_weights_snapshot": {
+        "Action": 1.1575,
+        "Horror": 1.1575,
+        "Sci-Fi": 1.1575,
+        "Adventure": 1.04,
+        "War": 0.9409,
+        "Thriller": 0.0849
+      }
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-12-26T06:02:59",
+      "outcome": "pick",
+      "clicked_side": "A",
+      "winning_model": "model_2_content",
+      "left_model_id": "model_2_content",
+      "right_model_id": "model_1_svd",
+      "first_mover": "model_1_svd",
+      "overlap_count": 0,
+      "overlap_movie_ids": [],
+      "picked_movie": {
+        "movie_idx": 3507,
+        "movie_id": 3576,
+        "title": "Hidden, The (1987)",
+        "genres": "Action|Horror|Sci-Fi",
+        "year": 1987,
+        "rank_in_slate": 2,
+        "tag": "[Core Match]"
+      },
+      "list_a_stats": {
+        "top_genre": "Action",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.5958
+      },
+      "list_b_stats": {
+        "top_genre": "Action",
+        "core_cap": 3,
+        "core_count": 1,
+        "diversity_count": 4,
+        "top_genre_share": 0.2,
+        "ild": 1.0
+      },
+      "list_a_movie_ids": [
+        2916,
+        3576,
+        480,
+        1219,
+        1175
+      ],
+      "list_b_movie_ids": [
+        1206,
+        1208,
+        1997,
+        1275,
+        2700
+      ],
+      "top_genre_after_round": "Action",
+      "genre_weights_snapshot": {
+        "Action": 1.2742,
+        "Horror": 1.2742,
+        "Sci-Fi": 1.2742,
+        "Adventure": 1.0088,
+        "War": 0.9127,
+        "Thriller": 0.0824
+      }
+    },
+    {
+      "round": 4,
+      "timestamp": "2026-12-26T06:03:02",
+      "outcome": "pick",
+      "clicked_side": "B",
+      "winning_model": "model_1_svd",
+      "left_model_id": "model_2_content",
+      "right_model_id": "model_1_svd",
+      "first_mover": "model_1_svd",
+      "overlap_count": 0,
+      "overlap_movie_ids": [],
+      "picked_movie": {
+        "movie_idx": 1241,
+        "movie_id": 1261,
+        "title": "Evil Dead II (Dead By Dawn) (1987)",
+        "genres": "Action|Adventure|Comedy|Horror",
+        "year": 1987,
+        "rank_in_slate": 2,
+        "tag": "[Core Match]"
+      },
+      "list_a_stats": {
+        "top_genre": "Action",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.505
+      },
+      "list_b_stats": {
+        "top_genre": "Action",
+        "core_cap": 3,
+        "core_count": 2,
+        "diversity_count": 3,
+        "top_genre_share": 0.4,
+        "ild": 0.8939
+      },
+      "list_a_movie_ids": [
+        1320,
+        1374,
+        2613,
+        1584,
+        1270
+      ],
+      "list_b_movie_ids": [
+        1199,
+        1261,
+        50,
+        1250,
+        3702
+      ],
+      "top_genre_after_round": "Action",
+      "genre_weights_snapshot": {
+        "Action": 1.3617,
+        "Horror": 1.3617,
+        "Sci-Fi": 1.236,
+        "Adventure": 1.0963,
+        "War": 0.8853,
+        "Comedy": 0.1554
+      }
+    },
+    {
+      "round": 5,
+      "timestamp": "2026-12-26T06:03:06",
+      "outcome": "pick",
+      "clicked_side": "A",
+      "winning_model": "model_2_content",
+      "left_model_id": "model_2_content",
+      "right_model_id": "model_1_svd",
+      "first_mover": "model_2_content",
+      "overlap_count": 0,
+      "overlap_movie_ids": [],
+      "picked_movie": {
+        "movie_idx": 1258,
+        "movie_id": 1278,
+        "title": "Young Frankenstein (1974)",
+        "genres": "Comedy|Horror",
+        "year": 1974,
+        "rank_in_slate": 5,
+        "tag": "[Diversity Pick]"
+      },
+      "list_a_stats": {
+        "top_genre": "Action",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.6247
+      },
+      "list_b_stats": {
+        "top_genre": "Action",
+        "core_cap": 3,
+        "core_count": 1,
+        "diversity_count": 4,
+        "top_genre_share": 0.2,
+        "ild": 1.0
+      },
+      "list_a_movie_ids": [
+        1356,
+        1690,
+        2617,
+        1921,
+        1278
+      ],
+      "list_b_movie_ids": [
+        3703,
+        1321,
+        1265,
+        1262,
+        2762
+      ],
+      "top_genre_after_round": "Horror",
+      "genre_weights_snapshot": {
+        "Horror": 1.5367,
+        "Action": 1.3208,
+        "Sci-Fi": 1.1989,
+        "Adventure": 1.0634,
+        "War": 0.8587,
+        "Comedy": 0.3304
+      }
+    },
+    {
+      "round": 6,
+      "timestamp": "2026-12-26T06:03:12",
+      "outcome": "pick",
+      "clicked_side": "A",
+      "winning_model": "model_1_svd",
+      "left_model_id": "model_1_svd",
+      "right_model_id": "model_2_content",
+      "first_mover": "model_2_content",
+      "overlap_count": 0,
+      "overlap_movie_ids": [],
+      "picked_movie": {
+        "movie_idx": 1238,
+        "movie_id": 1258,
+        "title": "Shining, The (1980)",
+        "genres": "Horror",
+        "year": 1980,
+        "rank_in_slate": 3,
+        "tag": "[Core Match]"
+      },
+      "list_a_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 1,
+        "diversity_count": 4,
+        "top_genre_share": 0.2,
+        "ild": 1.0
+      },
+      "list_b_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.3383
+      },
+      "list_a_movie_ids": [
+        1136,
+        780,
+        1258,
+        1247,
+        1303
+      ],
+      "list_b_movie_ids": [
+        1762,
+        1580,
+        2167,
+        1127,
+        610
+      ],
+      "top_genre_after_round": "Horror",
+      "genre_weights_snapshot": {
+        "Horror": 1.8867,
+        "Action": 1.2812,
+        "Sci-Fi": 1.1629,
+        "Adventure": 1.0315,
+        "War": 0.8329,
+        "Comedy": 0.3205
+      }
+    },
+    {
+      "round": 7,
+      "timestamp": "2026-12-26T06:03:14",
+      "outcome": "pick",
+      "clicked_side": "B",
+      "winning_model": "model_1_svd",
+      "left_model_id": "model_2_content",
+      "right_model_id": "model_1_svd",
+      "first_mover": "model_1_svd",
+      "overlap_count": 0,
+      "overlap_movie_ids": [],
+      "picked_movie": {
+        "movie_idx": 1373,
+        "movie_id": 1394,
+        "title": "Raising Arizona (1987)",
+        "genres": "Comedy",
+        "year": 1987,
+        "rank_in_slate": 3,
+        "tag": "[Diversity Pick]"
+      },
+      "list_a_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.458
+      },
+      "list_b_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 1,
+        "diversity_count": 4,
+        "top_genre_share": 0.2,
+        "ild": 0.95
+      },
+      "list_a_movie_ids": [
+        2614,
+        2366,
+        1210,
+        2664,
+        1129
+      ],
+      "list_b_movie_ids": [
+        1982,
+        2529,
+        1394,
+        593,
+        1198
+      ],
+      "top_genre_after_round": "Horror",
+      "genre_weights_snapshot": {
+        "Horror": 1.8301,
+        "Action": 1.2428,
+        "Sci-Fi": 1.128,
+        "Adventure": 1.0006,
+        "War": 0.8079,
+        "Comedy": 0.6705
+      }
+    },
+    {
+      "round": 8,
+      "timestamp": "2026-12-26T06:03:20",
+      "outcome": "pick",
+      "clicked_side": "A",
+      "winning_model": "model_1_svd",
+      "left_model_id": "model_1_svd",
+      "right_model_id": "model_2_content",
+      "first_mover": "model_2_content",
+      "overlap_count": 0,
+      "overlap_movie_ids": [],
+      "picked_movie": {
+        "movie_idx": 1183,
+        "movie_id": 1201,
+        "title": "Good, The Bad and The Ugly, The (1966)",
+        "genres": "Action|Western",
+        "year": 1966,
+        "rank_in_slate": 3,
+        "tag": "[Diversity Pick]"
+      },
+      "list_a_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 1,
+        "diversity_count": 4,
+        "top_genre_share": 0.2,
+        "ild": 0.8531
+      },
+      "list_b_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.6775
+      },
+      "list_a_movie_ids": [
+        968,
+        2174,
+        1201,
+        1288,
+        2628
+      ],
+      "list_b_movie_ids": [
+        2455,
+        1291,
+        2716,
+        1335,
+        3527
+      ],
+      "top_genre_after_round": "Horror",
+      "genre_weights_snapshot": {
+        "Horror": 1.7752,
+        "Action": 1.4178,
+        "Sci-Fi": 1.0942,
+        "Adventure": 0.9706,
+        "War": 0.7837,
+        "Comedy": 0.6504
+      }
+    },
+    {
+      "round": 9,
+      "timestamp": "2026-12-26T06:03:22",
+      "outcome": "pick",
+      "clicked_side": "B",
+      "winning_model": "model_1_svd",
+      "left_model_id": "model_2_content",
+      "right_model_id": "model_1_svd",
+      "first_mover": "model_2_content",
+      "overlap_count": 0,
+      "overlap_movie_ids": [],
+      "picked_movie": {
+        "movie_idx": 2735,
+        "movie_id": 2804,
+        "title": "Christmas Story, A (1983)",
+        "genres": "Comedy|Drama",
+        "year": 1983,
+        "rank_in_slate": 1,
+        "tag": "[Diversity Pick]"
+      },
+      "list_a_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.6184
+      },
+      "list_b_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 1,
+        "diversity_count": 4,
+        "top_genre_share": 0.2,
+        "ild": 1.0
+      },
+      "list_a_movie_ids": [
+        611,
+        3727,
+        1376,
+        2367,
+        1233
+      ],
+      "list_b_movie_ids": [
+        2804,
+        1333,
+        1587,
+        1089,
+        1301
+      ],
+      "top_genre_after_round": "Horror",
+      "genre_weights_snapshot": {
+        "Horror": 1.7219,
+        "Action": 1.3753,
+        "Sci-Fi": 1.0614,
+        "Adventure": 0.9415,
+        "Comedy": 0.8254,
+        "War": 0.7602
+      }
+    },
+    {
+      "round": 10,
+      "timestamp": "2026-12-26T06:03:25",
+      "outcome": "pick",
+      "clicked_side": "A",
+      "winning_model": "model_1_svd",
+      "left_model_id": "model_1_svd",
+      "right_model_id": "model_2_content",
+      "first_mover": "model_1_svd",
+      "overlap_count": 1,
+      "overlap_movie_ids": [
+        1197
+      ],
+      "picked_movie": {
+        "movie_idx": 2722,
+        "movie_id": 2791,
+        "title": "Airplane! (1980)",
+        "genres": "Comedy",
+        "year": 1980,
+        "rank_in_slate": 5,
+        "tag": "[Diversity Pick]"
+      },
+      "list_a_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 1,
+        "diversity_count": 4,
+        "top_genre_share": 0.2,
+        "ild": 0.925
+      },
+      "list_b_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.5956
+      },
+      "list_a_movie_ids": [
+        1200,
+        1197,
+        296,
+        3499,
+        2791
+      ],
+      "list_b_movie_ids": [
+        1196,
+        1255,
+        2525,
+        1197,
+        3696
+      ],
+      "top_genre_after_round": "Horror",
+      "genre_weights_snapshot": {
+        "Horror": 1.6702,
+        "Action": 1.334,
+        "Comedy": 1.1754,
+        "Sci-Fi": 1.0296,
+        "Adventure": 0.9133,
+        "War": 0.7374
+      }
+    },
+    {
+      "round": 11,
+      "timestamp": "2026-12-26T06:03:27",
+      "outcome": "pick",
+      "clicked_side": "A",
+      "winning_model": "model_2_content",
+      "left_model_id": "model_2_content",
+      "right_model_id": "model_1_svd",
+      "first_mover": "model_1_svd",
+      "overlap_count": 1,
+      "overlap_movie_ids": [
+        1387
+      ],
+      "picked_movie": {
+        "movie_idx": 2219,
+        "movie_id": 2288,
+        "title": "Thing, The (1982)",
+        "genres": "Action|Horror|Sci-Fi|Thriller",
+        "year": 1982,
+        "rank_in_slate": 1,
+        "tag": "[Core Match]"
+      },
+      "list_a_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.6775
+      },
+      "list_b_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 1,
+        "diversity_count": 4,
+        "top_genre_share": 0.2,
+        "ild": 0.8684
+      },
+      "list_a_movie_ids": [
+        2288,
+        2867,
+        1387,
+        3104,
+        29
+      ],
+      "list_b_movie_ids": [
+        1387,
+        3471,
+        3421,
+        541,
+        2028
+      ],
+      "top_genre_after_round": "Horror",
+      "genre_weights_snapshot": {
+        "Horror": 1.7577,
+        "Action": 1.4215,
+        "Comedy": 1.1401,
+        "Sci-Fi": 1.1171,
+        "Adventure": 0.8859,
+        "War": 0.7153
+      }
+    },
+    {
+      "round": 12,
+      "timestamp": "2026-12-26T06:03:30",
+      "outcome": "pick",
+      "clicked_side": "A",
+      "winning_model": "model_2_content",
+      "left_model_id": "model_2_content",
+      "right_model_id": "model_1_svd",
+      "first_mover": "model_2_content",
+      "overlap_count": 0,
+      "overlap_movie_ids": [],
+      "picked_movie": {
+        "movie_idx": 3708,
+        "movie_id": 3777,
+        "title": "Nekromantik (1987)",
+        "genres": "Comedy|Horror",
+        "year": 1987,
+        "rank_in_slate": 2,
+        "tag": "[Core Match]"
+      },
+      "list_a_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.6459
+      },
+      "list_b_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 1,
+        "diversity_count": 4,
+        "top_genre_share": 0.2,
+        "ild": 1.0
+      },
+      "list_a_movie_ids": [
+        1240,
+        3777,
+        2256,
+        2368,
+        3175
+      ],
+      "list_b_movie_ids": [
+        1997,
+        1206,
+        3671,
+        1208,
+        1275
+      ],
+      "top_genre_after_round": "Horror",
+      "genre_weights_snapshot": {
+        "Horror": 1.9327,
+        "Action": 1.3789,
+        "Comedy": 1.3151,
+        "Sci-Fi": 1.0836,
+        "Adventure": 0.8593,
+        "War": 0.6938
+      }
+    },
+    {
+      "round": 13,
+      "timestamp": "2026-12-26T06:03:33",
+      "outcome": "pick",
+      "clicked_side": "B",
+      "winning_model": "model_2_content",
+      "left_model_id": "model_1_svd",
+      "right_model_id": "model_2_content",
+      "first_mover": "model_2_content",
+      "overlap_count": 0,
+      "overlap_movie_ids": [],
+      "picked_movie": {
+        "movie_idx": 1222,
+        "movie_id": 1242,
+        "title": "Glory (1989)",
+        "genres": "Action|Drama|War",
+        "year": 1989,
+        "rank_in_slate": 5,
+        "tag": "[Diversity Pick]"
+      },
+      "list_a_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 1,
+        "diversity_count": 4,
+        "top_genre_share": 0.2,
+        "ild": 0.9
+      },
+      "list_b_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.6173
+      },
+      "list_a_movie_ids": [
+        1923,
+        1219,
+        750,
+        1954,
+        3702
+      ],
+      "list_b_movie_ids": [
+        2613,
+        2003,
+        1374,
+        1320,
+        1242
+      ],
+      "top_genre_after_round": "Horror",
+      "genre_weights_snapshot": {
+        "Horror": 1.8747,
+        "Action": 1.4956,
+        "Comedy": 1.2756,
+        "Sci-Fi": 1.0511,
+        "Adventure": 0.8335,
+        "War": 0.8105
+      }
+    },
+    {
+      "round": 14,
+      "timestamp": "2026-12-26T06:03:39",
+      "outcome": "pick",
+      "clicked_side": "A",
+      "winning_model": "model_2_content",
+      "left_model_id": "model_2_content",
+      "right_model_id": "model_1_svd",
+      "first_mover": "model_2_content",
+      "overlap_count": 0,
+      "overlap_movie_ids": [],
+      "picked_movie": {
+        "movie_idx": 1204,
+        "movie_id": 1222,
+        "title": "Full Metal Jacket (1987)",
+        "genres": "Action|Drama|War",
+        "year": 1987,
+        "rank_in_slate": 4,
+        "tag": "[Diversity Pick]"
+      },
+      "list_a_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 3,
+        "diversity_count": 2,
+        "top_genre_share": 0.6,
+        "ild": 0.7009
+      },
+      "list_b_stats": {
+        "top_genre": "Horror",
+        "core_cap": 3,
+        "core_count": 1,
+        "diversity_count": 4,
+        "top_genre_share": 0.2,
+        "ild": 0.8726
+      },
+      "list_a_movie_ids": [
+        1690,
+        1241,
+        2617,
+        1222,
+        3070
+      ],
+      "list_b_movie_ids": [
+        3552,
+        1321,
+        3703,
+        919,
+        1220
+      ],
+      "top_genre_after_round": "Horror",
+      "genre_weights_snapshot": {
+        "Horror": 1.8185,
+        "Action": 1.6123,
+        "Comedy": 1.2373,
+        "Sci-Fi": 1.0196,
+        "War": 0.9272,
+        "Adventure": 0.8085
+      }
+    }
+  ]
+}
